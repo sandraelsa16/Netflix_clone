@@ -1,19 +1,16 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
 import './App.css'
 import Header from './Components/Header'
 import Hero from './Components/Hero'
-import Movies from './Components/Movies'
+import TrendingData from './Components/Trending Data'
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
     <>
-     <Header/>
-     <Hero/>
-     <Movies/>
+    <div className="min-h-screen bg-background text-foreground transition-colors duration-300">
+      <Header />
+      <Hero />
+      <TrendingData />
+    </div>
     </>
   )
 }
